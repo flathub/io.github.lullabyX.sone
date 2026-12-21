@@ -34,7 +34,6 @@ finish-args:
   - --filesystem=xdg-run/snap.discord:create
   - --filesystem=xdg-run/snap.discord-canary:create
   - --talk-name=org.kde.StatusNotifierWatcher
-  - --env=WEBKIT_DISABLE_COMPOSITING_MODE=1
 build-options:
   append-path: /run/build/sone/.npm-global/bin:/usr/lib/sdk/node24/bin:/usr/lib/sdk/rust-stable/bin
 modules:
